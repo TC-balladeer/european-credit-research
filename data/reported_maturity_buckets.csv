@@ -1,0 +1,10 @@
+issuer,currency,bucket,debt_and_lease_cashflow
+Ryanair,EUR,1 year,1257.4
+Ryanair,EUR,1-2 years,46.6
+Ryanair,EUR,2-3 years,33.3
+Ryanair,EUR,3-4 years,163.6
+Ryanair,EUR,Thereafter,41.1
+easyJet,GBP,1 year,325
+easyJet,GBP,1-2 years,1298
+easyJet,GBP,2-5 years,1211
+easyJet,GBP,Over 5 years,304
