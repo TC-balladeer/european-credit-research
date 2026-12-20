@@ -1,0 +1,16 @@
+test_cash_reconciliation (test_credit.Tests.test_cash_reconciliation) ... ok
+test_cash_service (test_credit.Tests.test_cash_service) ... ok
+test_finance_coverage (test_credit.Tests.test_finance_coverage) ... ok
+test_funding_gap (test_credit.Tests.test_funding_gap) ... ok
+test_invalid_haircut (test_credit.Tests.test_invalid_haircut) ... ok
+test_leverage (test_credit.Tests.test_leverage) ... ok
+test_missing_year (test_credit.Tests.test_missing_year) ... ok
+test_negative_service (test_credit.Tests.test_negative_service) ... ok
+test_reported_maturity_total (test_credit.Tests.test_reported_maturity_total) ... ok
+test_rows (test_credit.Tests.test_rows) ... ok
+test_shock_order (test_credit.Tests.test_shock_order) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.078s
+
+OK
