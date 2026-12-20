@@ -1,0 +1,10 @@
+# Primary source and modeling assumptions
+
+- Ryanair [FY26 annual report](https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf), p. 4 and p. 169: annual revenue, operating earnings, cash and lease-inclusive gross debt. Gross cash and fuel are rounded to whole millions.
+- Ryanair [FY26 results](https://investor.ryanair.com/wp-content/uploads/2026/05/FY26-Ryanair-Results.pdf): depreciation and cash PPE purchases.
+- Ryanair [FY26 Form 20-F](https://investor.ryanair.com/wp-content/uploads/2026/06/20F-Statement-2026.pdf), Note 19 (gross finance expense), p. 142 (undiscounted debt and lease contractual amounts, including interest).
+- easyJet [2026 Annual Report and Accounts](https://s203.q4cdn.com/522538739/files/content_files/51803_easyjet_AR26_Interactive-Web.pdf), pp. 22, 89, 93, 104 and 128: revenue, operating profit, fuel, depreciation/amortization, gross finance charges, investments, debt and lease balances, cash PPE purchases, and note 27 undiscounted contractual maturities.
+
+Reported maturities are preserved separately in reported_maturity_buckets.csv. Year-one and year-two values are directly reported. easyJet's years 3-5 aggregate is distributed equally across those three years, whereas its beyond-five-year amount is excluded from the five-year cash model. Ryanair's remaining contractual bucket after year four is conservatively assigned entirely to year five, although some payments can be later. These modeled annualizations are not actual maturity dates.
+
+Currencies are EUR million for Ryanair (March fiscal year-end), GBP million for easyJet (September). No currency conversion. Gross cash definitions include qualifying investments and are not identical between issuers. Debt service includes principal, lease payments and contractual interest; do not subtract interest a second time. No derivative settlement, trade payables or purchase commitments are added to debt service; model capex is a separate assumed cash PPE spend. A scenario is an illustrative sensitivity exercise on FY26 actuals, not an issuer earnings forecast, agency rating, or a full liquidity forecast.
