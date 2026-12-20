@@ -1,0 +1,16 @@
+scenario,year,revenue_growth,fuel_price_change,other_cost_inflation
+Base,1,0.02,0.02,0.02
+Base,2,0.02,0.02,0.02
+Base,3,0.02,0.02,0.02
+Base,4,0.02,0.02,0.02
+Base,5,0.02,0.02,0.02
+Adverse,1,-0.10,0.20,0.04
+Adverse,2,0.02,0.00,0.02
+Adverse,3,0.04,-0.05,0.02
+Adverse,4,0.03,0.02,0.02
+Adverse,5,0.02,0.02,0.02
+Severe,1,-0.20,0.35,0.06
+Severe,2,-0.03,0.10,0.04
+Severe,3,0.04,-0.05,0.02
+Severe,4,0.04,0.02,0.02
+Severe,5,0.03,0.02,0.02
